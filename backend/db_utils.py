@@ -4,7 +4,7 @@ from fastapi import HTTPException
 import numpy as np
 
 # Kết nối MongoDB
-client = MongoClient("mongodb://localhost:27017/")  # Thay đổi nếu cần
+client = MongoClient("mongodb://localhost:27017/")  # Thay đổi nếu 
 db = client["face_recognition_db"]
 face_collection = db["faces"]
 
